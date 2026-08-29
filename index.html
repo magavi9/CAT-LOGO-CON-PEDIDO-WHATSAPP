@@ -442,6 +442,31 @@
             font-size: 0.95rem;
         }
 
+        .client-requirements-box {
+            background: linear-gradient(135deg, rgba(37, 211, 102, 0.08) 0%, rgba(56, 189, 248, 0.08) 100%);
+            border: 1.5px solid var(--primary);
+            border-radius: var(--radius);
+            padding: 25px 30px;
+            margin-top: 35px;
+            text-align: center;
+        }
+
+        .client-requirements-box h4 {
+            color: var(--primary);
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .client-requirements-box p {
+            color: var(--text-main);
+            font-size: 1.05rem;
+            font-weight: 600;
+        }
+
         /* FAQ */
         .faq-grid {
             display: grid;
@@ -511,7 +536,7 @@
     <header>
         <div class="container nav-content">
             <div class="logo">
-                <img src="logo.png" alt="GAIA - IA a tu medida" style="height: 28px; width: auto; object-fit: contain; background: #FFFFFF; padding: 2px 8px; border-radius: 6px; vertical-align: middle;">
+                <img src="logo.png" alt="GAIA - IA a tu medida" style="height: 38px; width: auto; object-fit: contain; border-radius: 8px; vertical-align: middle;">
             </div>
             <a href="#agendar" class="btn-nav">Agendar 20 min</a>
         </div>
@@ -641,29 +666,69 @@
         </div>
     </section>
 
-    <!-- CÓMO SE COTIZA / PRESUPUESTO -->
+    <!-- CÓMO SE ARMA LA INVERSIÓN -->
     <section id="como-cotizamos">
         <div class="container">
-            <h2 class="section-title">¿Cómo trabajamos y de dónde sale el presupuesto?</h2>
-            <p class="section-subtitle">Transparencia total: El valor exacto se ajusta 100% a la escala y necesidad de tu local</p>
+            <h2 class="section-title">Cómo se arma la inversión</h2>
+            <p class="section-subtitle">Cotizamos cada proyecto sobre una demo funcional adaptada a tu rubro, no sobre ideas al aire.</p>
 
-            <div class="pricing-logic-grid">
-                <div class="logic-card">
-                    <h4>1. Escala de Productos</h4>
-                    <p>No es lo mismo un menú de rotisería con 15 platos que un local de ropa con 200 prendas y variaciones de talles. El valor de implementación se calcula según la cantidad de ítems a configurar.</p>
+            <!-- EXPLICACIÓN DE INVERSIÓN -->
+            <div style="background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius); padding: 35px; margin-bottom: 35px;">
+                <p style="font-size: 1.1rem; color: var(--text-main); line-height: 1.7; margin-bottom: 20px;">
+                    La inversión se define según el alcance técnico, la cantidad de productos iniciales, los plazos de entrega y si requerís soporte continuo.
+                </p>
+                <div style="background: rgba(239, 68, 68, 0.08); border-left: 4px solid #EF4444; border-radius: 8px; padding: 16px 20px; margin-bottom: 20px;">
+                    <p style="color: var(--text-muted); font-size: 0.95rem; margin: 0;">
+                        <strong>⚠️ Importante:</strong> No incluye desarrollos fuera de la estructura pactada ni integraciones externas complejas.
+                    </p>
                 </div>
-                <div class="logic-card">
-                    <h4>2. Nivel de Personalización</h4>
-                    <p>Configuramos tus opciones específicas: horarios de delivery, zonas de envío, métodos de pago (Efectivo, Transferencia, MP) y variantes de cada producto.</p>
-                </div>
-                <div class="logic-card">
-                    <h4>3. Puesta en Marcha + Soporte</h4>
-                    <p>Incluye la carga inicial completa, la prueba en vivo y el soporte continuo para que nunca te quedes solo frente a cualquier cambio de precios o productos.</p>
+                <div style="background: rgba(37, 211, 102, 0.08); border-left: 4px solid var(--primary); border-radius: 8px; padding: 16px 20px;">
+                    <p style="color: var(--text-main); font-size: 1.05rem; font-weight: 600; margin: 0;">
+                        🔒 El presupuesto exacto se presenta en privado al finalizar la reunión de 20 minutos.
+                    </p>
                 </div>
             </div>
 
+            <!-- CAMINO DE TRABAJO EN 6 PASOS -->
+            <h3 style="text-align: center; font-size: 1.5rem; font-weight: 700; margin-bottom: 25px; color: var(--accent);">Proceso de trabajo estructurado</h3>
+            <div class="pricing-logic-grid">
+                <div class="logic-card">
+                    <h4>1. Reunión de 20 minutos</h4>
+                    <p>Entendemos el problema específico de tu negocio y tus objetivos de ventas por WhatsApp.</p>
+                </div>
+                <div class="logic-card">
+                    <h4>2. Demo adaptada a tu negocio</h4>
+                    <p>La ves funcionando antes del presupuesto, adaptada a la dinámica de tu rubro.</p>
+                </div>
+                <div class="logic-card">
+                    <h4>3. Alcance por escrito</h4>
+                    <p>Claridad total: definimos exactamente qué incluye la solución y qué no.</p>
+                </div>
+                <div class="logic-card">
+                    <h4>4. Construcción</h4>
+                    <p>7, 14 o 30 días según la complejidad y cantidad de productos de tu local.</p>
+                </div>
+                <div class="logic-card">
+                    <h4>5. Entrega + 1 ajuste</h4>
+                    <p>Puesta en marcha, revisión en vivo y ajuste final para que quede funcionando 100% perfecto.</p>
+                </div>
+                <div class="logic-card">
+                    <h4>6. Soporte y evolución posterior</h4>
+                    <p>Seguimiento continuo, soporte técnico y acompañamiento posterior al lanzamiento.</p>
+                </div>
+            </div>
+
+            <!-- RECUADRO DE REQUERIMIENTOS DEL CLIENTE -->
+            <div class="client-requirements-box">
+                <h4>📌 ¿Qué necesitamos de tu parte?</h4>
+                <p>Únicamente tus datos/listado inicial y 1 reunión semanal de seguimiento.</p>
+            </div>
+
+            <!-- CTA BOTÓN PRINCIPAL -->
             <div style="text-align: center; margin-top: 40px;">
-                <p style="color: var(--text-muted); margin-bottom: 20px;">* El presupuesto exacto se define en una breve videollamada de 20 minutos luego de analizar tu negocio.</p>
+                <a href="https://wa.me/?text=Hola%20Mara,%20vi%20tu%20demo%20de%20cat%C3%A1logo%20y%20quiero%20agendar%20la%20reuni%C3%B3n%20de%2020%20minutos%20para%20mi%20local" target="_blank" class="btn-primary" style="font-size: 1.15rem; padding: 18px 36px; display: inline-flex;">
+                    📅 Agendá tu reunión de 20 minutos
+                </a>
             </div>
         </div>
     </section>
